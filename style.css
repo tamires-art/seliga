@@ -1,0 +1,138 @@
+
+/* CONFIGURAÇÃO GERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+
+    /* DESAFIO 1:
+       Escolha uma cor de fundo ou gradiente */
+
+    background: #50878f;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CONTAINER PRINCIPAL */
+
+.container {
+    width: 90%;
+    max-width: 500px;
+
+    /* DESAFIO 2:
+       Personalize o cartão */
+
+    background: #f0f0f0;
+
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+/* TÍTULOS */
+
+h1 {
+    margin-bottom: 10px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+/* CRONÔMETRO */
+
+#contador {
+    font-size: 60px;
+
+    font-weight: bold;
+
+    /* DESAFIO 3:
+       Escolha a cor do contador */
+
+    color: #bd1919;
+
+    margin: 25px;
+}
+
+/* BOTÕES */
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    /* DESAFIO 4:
+       Personalize a aparência */
+}
+
+button:hover {
+    /* DESAFIO 5:
+       Criar efeito ao passar o mouse */
+    
+    background-color: #1e40af;
+    transform: scale(1.05);
+}
+
+/* BARRA DE PROGRESSO */
+
+.barra {
+    width: 100%;
+    height: 12px;
+    background: #cccccc;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#progresso {
+    width: 100%;
+    height: 100%;
+    background: #ff7300;
+}
+
+/* DESAFIO 6:
+   Criar responsividade para celulares */
+
+@media (max-width: 600px) {
+
+    /* Complete os estilos */
+body {
+        padding: 10px;
+    }
+
+    .card {
+        width: 100%;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    #contador {
+        font-size: 40px;
+    }
+
+    input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    button {
+        width: 100%;
+        margin-bottom: 10px;
+        font-size: 16px;
+    }
+}
+
